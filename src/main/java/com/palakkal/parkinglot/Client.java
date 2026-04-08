@@ -55,23 +55,3 @@ public class Client {
         System.out.println(responseDto);
     }
 }
-
-// I want a feature to update the address for a ParkingLot
-// 2 waqys to structure of code
-// 1. Package by Layer:
-//      Have all the models together
-//      Have all the services together
-// 2. Package by feature:
-//      Have everything related to 1 feature together
-//      ..../parkingLot
-//                     /ParkingLotController
-//                     /ParkingLotService
-//                     /ParkingLot
-//                     /ParkingLotRepository
-//                     /ParkingLotUtils
-// Google prefers Package BY Feature
-
-// Break till 10:53
-// 1. Try to implement updateAddress()
-//  /parkingLot/create
-//  /tickets/create
